@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding:0 ;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html {
+    scroll-behavior:smooth ;
+}
+
+.class{
+    width: 100%;
+    height: 5vh;
+}
+
+.class nav{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 0 8px rgba(0, 0, 0, .6);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background-color:rgb(128, 128,128, 0.75);
+
+}
+
+.class nav .logo {
+    font-size: 27px;
+    color: #c72092;
+    margin: 5px 0;
+    cursor: pointer;
+    position: relative;
+}
+
+.class nav .logo span{
+    color: #6c14d0;
+    text-decoration: underline;
+}
+
+
+.class nav ul li {
+    display: inline-block;
+    margin: 5px 15px;
+}
+
+.class nav ul li a {
+    text-decoration: none;
+    color: black;
+    transition: .2s;
+    
+}
+
+.class nav ul li a:hover{
+  color: #c72092;
+}
+.class nav .icons i{
+  margin: 0 4px;
+  cursor: pointer;
+  transition: .3s;
+  font-size: 18px;
+
+}
+
+.class nav .icons i:hover {
+    color: #c72092;
+}
+
+.class .main {
+    margin-top:40px;
+}
+
+.class .main .main_content{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+/*perfume*/
+
+.perfume{
+    width: 100%;
+    height: 100%;
+    padding: 25px 0 ;
+}
+
+.perfume h1 {
+   
+    margin: 35px;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    background: linear-gradient(to right ,#c72092,#6c14d0 );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.perfume .box{
+   
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 25px 0;
+}
+
+.perfume .box .card {
+    width: 270px;
+    height: 440px;
+    box-shadow: 0 0 15px #6c14d0;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px 20px;
+    background: #f6f6f6;
+}
+
+.perfume .box .card .smal_card {
+    display:flex ; 
+    flex-flow: column;
+    position: absolute;
+    margin: 10px 0;
+    transform:translateX(-20px) ;
+    transition: .3s;
+    opacity: 0;
+}
+
+.perfume .box .card:hover .smal_card{
+    transform: translateX(2px);
+    cursor: pointer;
+    opacity: 1;
+}
+
+.perfume .box .card .image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.perfume .box .card .image img{
+    width: 150px;
+    margin: 15px 0;
+    transition: .3s;
+}
+
+
+.perfume .box .card:hover .image img {
+    transform: scale(1.1);
+}
+
+.perfume .box .card .smal_card i {
+    width: 45px;
+    height: 45px;
+    border-radius: 5px;
+    font-size: 18px;
+    margin: 2px 0 ;
+    line-height: 40px;
+    border: 2px solid #999999;
+    transition: .2s;
+    
+}
+
+.perfume .box .card .smal_card i:hover {
+    color: #c72092;
+}
+
+.perfume .box .card .products_text h2 {
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.perfume .box .card .products_text p{
+    color: #919191cb;
+    line-height: 25px;
+    margin: 10px 0;
+}
+
+.perfume .box .card .products_text h3{
+    margin: 5px 0;
+}
+
+.perfume .box .card .products_text .product_star{
+    color: orange;
+    margin-bottom: 20px;
+}
+
+.perfume .box .card .products_text .btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: linear-gradient(to right ,#c72092,#6c14d0 );
+    color: white;
+}
